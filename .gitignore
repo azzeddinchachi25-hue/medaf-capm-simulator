@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Tests et caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Variables d'environnement (ne jamais committer de clé)
+.env
+.env.local
+.env.*.local
+
+# Système et éditeurs
+.DS_Store
+*.pem
+.idea/
+.vscode/
+
+# Fichiers locaux de travail
+*.log

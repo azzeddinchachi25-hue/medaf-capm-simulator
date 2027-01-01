@@ -1,0 +1,27 @@
+# Application MEDAF/CAPM — dépendances épinglées
+# Environnement de référence : Python 3.15.0 (Windows), testé hors ligne.
+# Remarque : numpy 2.6 et scipy 1.18 exigent Python >= 3.12 ; le code utilise
+# une syntaxe compatible Python 3.11, mais les versions ci-dessous ont été
+# validées sur Python 3.15.0, seul interpréteur disponible sur la machine cible.
+
+# Moteur de calcul et statistiques
+numpy==2.6.0
+pandas==3.1.2
+scipy==1.18.1
+statsmodels==0.15.0
+
+# Interface et graphiques
+streamlit==1.69.0
+plotly==7.3.0
+
+# Import / export
+yfinance==0.2.66
+openpyxl==3.1.5
+xlrd==2.0.2
+python-docx==1.2.0
+reportlab==5.2.0
+pillow==13.0.0
+
+# Tests
+pytest==9.2.0
+pypdf==6.21.3
